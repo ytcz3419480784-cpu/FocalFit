@@ -1,0 +1,151 @@
+Command line invocation:
+    /Applications/Xcode_16.4.app/Contents/Developer/usr/bin/xcodebuild -project FocalFit.xcodeproj -target FocalFit -sdk iphoneos -configuration Release SYMROOT=/Users/runner/work/FocalFit/FocalFit/build CONFIGURATION_BUILD_DIR=/Users/runner/work/FocalFit/FocalFit/build/Products CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY= DEVELOPMENT_TEAM= build
+
+Build settings from command line:
+    CODE_SIGN_IDENTITY = 
+    CODE_SIGNING_ALLOWED = NO
+    CODE_SIGNING_REQUIRED = NO
+    CONFIGURATION_BUILD_DIR = /Users/runner/work/FocalFit/FocalFit/build/Products
+    DEVELOPMENT_TEAM = 
+    SDKROOT = iphoneos18.5
+    SYMROOT = /Users/runner/work/FocalFit/FocalFit/build
+
+note: Using codesigning identity override: 
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'FocalFit' in project 'FocalFit' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 9c0bfb00a89510b9bb66bdb99963150b
+Build description path: /Users/runner/work/FocalFit/FocalFit/build/XCBuildData/9c0bfb00a89510b9bb66bdb99963150b.xcbuilddata
+CreateBuildDirectory /Users/runner/work/FocalFit/FocalFit/build
+    cd /Users/runner/work/FocalFit/FocalFit/FocalFit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/FocalFit/FocalFit/build
+
+ClangStatCache /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+    cd /Users/runner/work/FocalFit/FocalFit/FocalFit.xcodeproj
+    /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -o /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit-f3208a475f4387fabcf029e785dc815f-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/runner/work/FocalFit/FocalFit/FocalFit.xcodeproj
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit-f3208a475f4387fabcf029e785dc815f-VFS-iphoneos/all-product-headers.yaml
+
+CreateBuildDirectory /Users/runner/work/FocalFit/FocalFit/build/Products
+    cd /Users/runner/work/FocalFit/FocalFit/FocalFit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/FocalFit/FocalFit/build/Products
+
+CreateBuildDirectory /Users/runner/work/FocalFit/FocalFit/build/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/runner/work/FocalFit/FocalFit/FocalFit.xcodeproj
+    builtin-create-build-directory /Users/runner/work/FocalFit/FocalFit/build/EagerLinkingTBDs/Release-iphoneos
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/empty-FocalFit.plist (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/empty-FocalFit.plist
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit_const_extract_protocols.json (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit_const_extract_protocols.json
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.SwiftFileList (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.SwiftFileList
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.SwiftConstValuesFileList (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.LinkFileList (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.LinkFileList
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit-OutputFileMap.json (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit-OutputFileMap.json
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit.hmap (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit.hmap
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit.DependencyStaticMetadataFileList (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit.DependencyMetadataFileList (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit.DependencyMetadataFileList
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-project-headers.hmap (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-project-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-own-target-headers.hmap (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-own-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-generated-files.hmap (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-generated-files.hmap
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-all-target-headers.hmap (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-all-target-headers.hmap
+
+WriteAuxiliaryFile /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-all-non-framework-target-headers.hmap (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    write-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-all-non-framework-target-headers.hmap
+
+MkDir /Users/runner/work/FocalFit/FocalFit/build/Products/FocalFit.app (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    /bin/mkdir -p /Users/runner/work/FocalFit/FocalFit/build/Products/FocalFit.app
+
+ProcessInfoPlistFile /Users/runner/work/FocalFit/FocalFit/build/Products/FocalFit.app/Info.plist /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/empty-FocalFit.plist (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    builtin-infoPlistUtility /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/empty-FocalFit.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/work/FocalFit/FocalFit/build/Products/FocalFit.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -requiredArchitecture arm64 -o /Users/runner/work/FocalFit/FocalFit/build/Products/FocalFit.app/Info.plist
+
+SwiftDriver FocalFit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    builtin-SwiftDriver -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name FocalFit -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/FocalFit/FocalFit/build/Products -F /Users/runner/work/FocalFit/FocalFit/build/Products -emit-localized-strings -emit-localized-strings-path /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-generated-files.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-own-target-headers.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-project-headers.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/Products/include -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit-Swift.h -working-directory /Users/runner/work/FocalFit/FocalFit -no-emit-module-separately-wmo
+
+SwiftCompile normal arm64 Compiling\ FocalFitApp.swift,\ ContentView.swift,\ CameraPreviewView.swift,\ CameraSession.swift,\ FaceAnalyzer.swift,\ RecommendationEngine.swift,\ Models.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/FocalFitApp.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/ContentView.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/CameraPreviewView.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/CameraSession.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/FaceAnalyzer.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/RecommendationEngine.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/Models.swift (in target 'FocalFit' from project 'FocalFit')
+
+CompileSwift normal arm64 (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    
+/Users/runner/work/FocalFit/FocalFit/FocalFit/CameraSession.swift:113:25: error: cannot convert value of type 'Float' to expected argument type 'CGFloat'
+                    max(Float(zoom), device.minAvailableVideoZoomFactor),
+                        ^
+                        CGFloat(   )
+
+Failed frontend command:
+/Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/runner/work/FocalFit/FocalFit/FocalFit/FocalFitApp.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/ContentView.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/CameraPreviewView.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/CameraSession.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/FaceAnalyzer.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/RecommendationEngine.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/Models.swift -supplementary-output-file-map /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/supplementaryOutputs-1 -emit-localized-strings -emit-localized-strings-path /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64 -target arm64-apple-ios16.0 -Xllvm -aarch64-use-tbi -enable-objc-interop -stack-check -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -I /Users/runner/work/FocalFit/FocalFit/build/Products -F /Users/runner/work/FocalFit/FocalFit/build/Products -no-color-diagnostics -g -debug-info-format\=dwarf -dwarf-version\=4 -swift-version 5 -enforce-exclusivity\=checked -O -serialize-debugging-options -const-gather-protocols-file /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/runner/work/FocalFit/FocalFit -resource-dir /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -file-compilation-dir /Users/runner/work/FocalFit/FocalFit -Xcc -ivfsstatcache -Xcc /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-generated-files.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-own-target-headers.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-project-headers.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/Products/include -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources -module-name FocalFit -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphoneos18.5 -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -enable-default-cmo -num-threads 3 -o /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFitApp.o -o /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/ContentView.o -o /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/CameraPreviewView.o -o /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/CameraSession.o -o /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FaceAnalyzer.o -o /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/RecommendationEngine.o -o /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/Models.o -index-unit-output-path /FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFitApp.o -index-unit-output-path /FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/ContentView.o -index-unit-output-path /FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/CameraPreviewView.o -index-unit-output-path /FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/CameraSession.o -index-unit-output-path /FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FaceAnalyzer.o -index-unit-output-path /FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/RecommendationEngine.o -index-unit-output-path /FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/Models.o
+SwiftDriver\ Compilation FocalFit normal arm64 com.apple.xcode.tools.swift.compiler (in target 'FocalFit' from project 'FocalFit')
+    cd /Users/runner/work/FocalFit/FocalFit
+    builtin-Swift-Compilation -- /Applications/Xcode_16.4.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name FocalFit -O -whole-module-optimization -enforce-exclusivity\=checked @/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.SwiftFileList -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk -target arm64-apple-ios16.0 -g -Xfrontend -serialize-debugging-options -swift-version 5 -I /Users/runner/work/FocalFit/FocalFit/build/Products -F /Users/runner/work/FocalFit/FocalFit/build/Products -emit-localized-strings -emit-localized-strings-path /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64 -c -num-threads 3 -Xcc -ivfsstatcache -Xcc /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/iphoneos18.5-22F76-a529daf784b3616c7c04a36aeb7f5c05.sdkstatcache -output-file-map /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/9d/l02zfgrs7c16twd3wbpdmhkc0000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit_const_extract_protocols.json -Xcc -iquote -Xcc /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-generated-files.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-own-target-headers.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-all-target-headers.hmap -Xcc -iquote -Xcc /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/FocalFit-project-headers.hmap -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/Products/include -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources-normal/arm64 -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources/arm64 -Xcc -I/Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/DerivedSources -emit-objc-header -emit-objc-header-path /Users/runner/work/FocalFit/FocalFit/build/FocalFit.build/Release-iphoneos/FocalFit.build/Objects-normal/arm64/FocalFit-Swift.h -working-directory /Users/runner/work/FocalFit/FocalFit -no-emit-module-separately-wmo
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	CompileSwift normal arm64 (in target 'FocalFit' from project 'FocalFit')
+	SwiftCompile normal arm64 Compiling\ FocalFitApp.swift,\ ContentView.swift,\ CameraPreviewView.swift,\ CameraSession.swift,\ FaceAnalyzer.swift,\ RecommendationEngine.swift,\ Models.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/FocalFitApp.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/ContentView.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/CameraPreviewView.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/CameraSession.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/FaceAnalyzer.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/RecommendationEngine.swift /Users/runner/work/FocalFit/FocalFit/FocalFit/Models.swift (in target 'FocalFit' from project 'FocalFit')
+(2 failures)
