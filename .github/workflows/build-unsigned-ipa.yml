@@ -1,0 +1,58 @@
+name: Build unsigned iOS IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 30
+
+    steps:
+      - name: Check out project
+        uses: actions/checkout@v4
+
+      - name: Show Xcode version
+        run: |
+          xcodebuild -version
+          xcode-select -p
+
+      - name: Build iPhone app without signing
+        run: |
+          set -euo pipefail
+          xcodebuild \
+            -project FocalFit.xcodeproj \
+            -target FocalFit \
+            -sdk iphoneos \
+            -configuration Release \
+            SYMROOT="$GITHUB_WORKSPACE/build" \
+            CONFIGURATION_BUILD_DIR="$GITHUB_WORKSPACE/build/Products" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            DEVELOPMENT_TEAM="" \
+            build
+
+      - name: Package unsigned IPA
+        run: |
+          set -euo pipefail
+          APP_PATH="$(find "$GITHUB_WORKSPACE/build/Products" -maxdepth 2 -name 'FocalFit.app' -type d | head -n 1)"
+          if [ -z "$APP_PATH" ]; then
+            echo "FocalFit.app was not found. Build output:"
+            find "$GITHUB_WORKSPACE/build" -maxdepth 4 -type d
+            exit 1
+          fi
+
+          rm -rf "$GITHUB_WORKSPACE/build/Payload"
+          mkdir -p "$GITHUB_WORKSPACE/build/Payload"
+          cp -R "$APP_PATH" "$GITHUB_WORKSPACE/build/Payload/"
+
+          cd "$GITHUB_WORKSPACE/build"
+          ditto -c -k --sequesterRsrc --keepParent Payload FocalFit-unsigned.ipa
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: FocalFit-unsigned-ipa
+          path: build/FocalFit-unsigned.ipa
+          if-no-files-found: error
