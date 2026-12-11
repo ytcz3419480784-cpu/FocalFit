@@ -6,6 +6,9 @@ on:
       - main
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: macos-15
@@ -21,6 +24,8 @@ jobs:
           xcode-select -p
 
       - name: Build iPhone app without signing
+        id: build
+        continue-on-error: true
         run: |
           set -euo pipefail
           xcodebuild \
@@ -34,9 +39,10 @@ jobs:
             CODE_SIGNING_REQUIRED=NO \
             CODE_SIGN_IDENTITY="" \
             DEVELOPMENT_TEAM="" \
-            build
+            build 2>&1 | tee "$GITHUB_WORKSPACE/build.log"
 
       - name: Package unsigned IPA
+        if: steps.build.outcome == 'success'
         run: |
           set -euo pipefail
           APP_PATH="$(find "$GITHUB_WORKSPACE/build/Products" -maxdepth 2 -name 'FocalFit.app' -type d | head -n 1)"
@@ -54,8 +60,24 @@ jobs:
           ditto -c -k --sequesterRsrc --keepParent Payload FocalFit-unsigned.ipa
 
       - name: Upload IPA
+        if: steps.build.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
           name: FocalFit-unsigned-ipa
           path: build/FocalFit-unsigned.ipa
           if-no-files-found: error
+
+      - name: Publish build log for diagnosis
+        if: steps.build.outcome != 'success'
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B ci-logs
+          git add -f build.log
+          git commit -m "CI build log for ${GITHUB_SHA::7}"
+          git push --force origin ci-logs
+
+      - name: Mark build as failed
+        if: steps.build.outcome != 'success'
+        run: exit 1
