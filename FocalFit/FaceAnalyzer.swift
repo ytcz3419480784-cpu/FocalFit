@@ -190,8 +190,8 @@ final class FaceAnalyzer {
         landmarks: VNFaceLandmarks2D,
         contourWidth: Double
     ) -> Double {
-        let leftCenter = center(of: landmarks.leftPupil ?? landmarks.leftEye)
-        let rightCenter = center(of: landmarks.rightPupil ?? landmarks.rightEye)
+        let leftCenter = center(of: landmarks.leftPupil) ?? center(of: landmarks.leftEye)
+        let rightCenter = center(of: landmarks.rightPupil) ?? center(of: landmarks.rightEye)
         guard let leftCenter, let rightCenter else {
             return 0.30
         }

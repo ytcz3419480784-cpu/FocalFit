@@ -110,8 +110,8 @@ final class CameraSession: NSObject, ObservableObject {
             do {
                 try device.lockForConfiguration()
                 let clampedZoom = min(
-                    max(Float(zoom), device.minZoomFactor),
-                    device.maxZoomFactor
+                    max(Float(zoom), device.minAvailableVideoZoomFactor),
+                    device.maxAvailableVideoZoomFactor
                 )
                 device.videoZoomFactor = clampedZoom
                 device.unlockForConfiguration()
@@ -197,8 +197,8 @@ final class CameraSession: NSObject, ObservableObject {
 
             try device.lockForConfiguration()
             let baseZoom = min(
-                max(1.0, device.minZoomFactor),
-                device.maxZoomFactor
+                max(1.0, device.minAvailableVideoZoomFactor),
+                device.maxAvailableVideoZoomFactor
             )
             device.videoZoomFactor = baseZoom
             device.unlockForConfiguration()
